@@ -1,15 +1,16 @@
-const { defineConfig } = require("cypress");
+const { defineConfig } = require('cypress');
 
 module.exports = defineConfig({
-  retries: {
-    runMode: 2,
-    openMode: 0,
-  },
-
   e2e: {
-    baseUrl: "https://demoqa.com",
-    setupNodeEvents(on, config) {
-      // implement node event listeners here
+    baseUrl: 'https://qauto.forstudy.space',
+    retries: {
+      runMode: 2,
+      openMode: 0,
     },
+    setupNodeEvents(on, config) {},
+  },
+  env: {
+    username: 'guest',
+    password: 'welcome2qauto',
   },
 });

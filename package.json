@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/katerynamalasai-netizen/cypress#readme",
   "devDependencies": {
-    "cypress": "^15.18.0"
+    "cypress": "^15.18.0",
+    "prettier": "3.9.6"
   }
 }
