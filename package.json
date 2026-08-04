@@ -1,0 +1,26 @@
+{
+  "name": "cypress-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test:prod": "npx cypress open --config-file cypress.config.js",
+    "test:staging": "npx cypress open --config-file cypress.config.staging.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/katerynamalasai-netizen/cypress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/katerynamalasai-netizen/cypress/issues"
+  },
+  "homepage": "https://github.com/katerynamalasai-netizen/cypress#readme",
+  "devDependencies": {
+    "cypress": "^15.18.0",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}
