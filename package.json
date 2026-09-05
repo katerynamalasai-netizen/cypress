@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "npx cypress run",
-    "test:open": "npx cypress open"
+    "test:open": "npx cypress open",
+    "docker:build": "docker build -t cypress-docker:13.6.0 .",
+    "docker:run": "docker run --rm -it cypress-docker:13.6.0"
   },
   "repository": {
     "type": "git",
@@ -20,6 +22,6 @@
   },
   "homepage": "https://github.com/katerynamalasai-netizen/cypress#readme",
   "devDependencies": {
-    "cypress": "^15.19.0"
+    "cypress": "13.6.0"
   }
 }
